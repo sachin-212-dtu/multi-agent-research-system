@@ -1,0 +1,26 @@
+
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+langchain-classic
+langchain-anthropic
+
+# Agent Orchestration
+langgraph
+
+# Web Search Tools
+tavily-python
+ddgs
+
+# Data Validation
+pydantic
+
+# Environment Variables
+python-dotenv
+
+# HTTP and Web Scraping
+requests
+httpx
+beautifulsoup4
+aiohttp
